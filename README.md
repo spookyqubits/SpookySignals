@@ -6,7 +6,7 @@ Spooky Signals uses browser games to teach quantum communication, quantum key di
 
 ## Games
 
-- [Play Ghost Mail](https://spookyqubits.github.io/SpookySignals/games/ghost-mail/) as a Solo Courier, Solo Spy, or in Pass & Play for 2–3 people on one phone. Explore the Signal Lab, Calm Night and Noisy Night, and the [printable facilitator guide](https://spookyqubits.github.io/SpookySignals/games/ghost-mail/guide.html).
+- [Play Ghost Mail](https://spookyqubits.github.io/SpookySignals/games/ghost-mail/) as a Solo Courier, Solo Spy, or in Pass & Play for 2–3 people on one phone. Includes a Signal Lab, Calm Night and Noisy Night, an offline download, and a [printable facilitator guide](https://spookyqubits.github.io/SpookySignals/games/ghost-mail/guide.html).
 - [Play Ghost Relay](https://spookyqubits.github.io/SpookySignals/games/ghost-relay/), a six-delivery teleportation mission for a Solo Operator or 2–3 people sharing Sender, Courier, and Receiver roles. Includes a limited classical-resend budget, conditional X/Z corrections, state replays, a Relay Lab, and a [printable facilitator guide](https://spookyqubits.github.io/SpookySignals/games/ghost-relay/guide.html).
 
 Each game has its own folder under `games/`. Additional games can be added without changing the collection's address. Only completed games appear in the library.
